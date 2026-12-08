@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textures Rares &amp; Musique Libre | Pascal Delfosse</title>
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css" onerror="this.remove()">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css" onerror="this.remove()">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer onerror="this.remove()"></script>
+<script>(function(){try{var t=localStorage.getItem('theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+<style>:root{--hdr-grad:repeating-linear-gradient(45deg,#0a0a0a 0 16px,#e60023 16px 32px);--page-bg:repeating-linear-gradient(45deg,rgba(255,20,147,.06) 0 10px,transparent 10px 22px);--page-bgsize:auto;--accent:#e60023;}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html[data-theme="dark"]{--bg:#0a0a0a;--fg:#f5f5f5;--muted:#b0b0b0;--card:#161616;--cardbd:#2a2a2a;--hdrtxt:#fff;--shadow:rgba(0,0,0,.6)}
+html[data-theme="light"]{--bg:#f2f2f2;--fg:#141414;--muted:#555;--card:#ffffff;--cardbd:#d9d9d9;--hdrtxt:#fff;--shadow:rgba(0,0,0,.22)}
+body{margin:0;background-color:var(--bg);background-image:var(--page-bg);background-size:var(--page-bgsize);color:var(--fg);font-family:'Special Elite',Georgia,serif;line-height:1.45;min-height:100vh}
+a{color:var(--accent)}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 16px 60px}
+
+/* ---- triple-lock layer 1 : centrage des 3 menus (!important, selecteurs forts) ---- */
+body>nav.main-menu,body>nav.social-menu,body>header.toolbar{
+  display:flex !important;justify-content:center !important;align-items:center !important;
+  margin-left:auto !important;margin-right:auto !important;width:100% !important;float:none !important;
+  flex-wrap:wrap !important;text-align:center !important;
+}
+body>nav.main-menu>ul,body>nav.social-menu>ul{
+  display:flex !important;flex-wrap:wrap !important;justify-content:center !important;align-items:center !important;
+  margin:0 auto !important;padding:0 !important;list-style:none !important;width:auto !important;float:none !important;gap:2px;
+}
+
+/* ---- menu principal ---- */
+nav.main-menu{background:#000;border-bottom:3px solid var(--accent);padding:8px 6px;position:relative}
+nav.main-menu::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 22px,rgba(255,20,147,.10) 22px 23px);pointer-events:none}
+nav.main-menu li{margin:2px}
+nav.main-menu a{display:inline-block;color:#fff;text-decoration:none;text-transform:uppercase;letter-spacing:1px;
+  font-size:13px;padding:6px 12px;border:1px solid #333;background:#111;transition:all .25s ease;border-radius:2px}
+nav.main-menu a:hover{background:var(--accent);color:#000;border-color:#fff;transform:translateY(-2px) rotate(-1deg)}
+nav.main-menu a.active{background:var(--accent);color:#000;border-color:#fff;box-shadow:0 0 10px var(--accent)}
+
+/* ---- menu social ---- */
+nav.social-menu{background:#111;padding:8px 6px;border-bottom:2px dashed #444}
+nav.social-menu li{margin:3px}
+nav.social-menu a{display:inline-flex;align-items:center;gap:6px;color:#fff;text-decoration:none;font-size:13px;
+  padding:6px 14px;border:1px solid var(--accent);border-radius:18px;background:#000;transition:all .25s ease}
+nav.social-menu a:hover{background:var(--accent);color:#000;transform:scale(1.06)}
+nav.social-menu .social-icon{width:15px;height:15px;fill:currentColor}
+.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.5);transform:scale(0);animation:rip .6s linear;pointer-events:none}
+@keyframes rip{to{transform:scale(2.4);opacity:0}}
+
+/* ---- barre d'outils ---- */
+header.toolbar{background:#000;padding:10px 6px;gap:10px;border-bottom:3px solid #fff}
+.tb-btn{font-family:inherit;font-size:13px;cursor:pointer;border:2px solid #fff;color:#fff;background:#111;
+  padding:8px 16px;border-radius:3px;text-decoration:none;display:inline-flex;align-items:center;transition:all .25s ease;text-transform:uppercase;letter-spacing:.5px}
+.tb-btn:hover{transform:translateY(-2px);box-shadow:0 4px 0 var(--accent)}
+.music-btn{border:none;color:#000;font-weight:bold;background:linear-gradient(90deg,#ff1493,#e60023,#ffea00,#00e5ff,#ff1493);background-size:400% 100%;animation:musgrad 6s linear infinite}
+@keyframes musgrad{0%{background-position:0% 50%}100%{background-position:400% 50%}}
+.theme-btn:hover{box-shadow:0 4px 0 #fff}
+
+/* ---- fil d'Ariane ---- */
+nav.crumbs{max-width:1200px;margin:14px auto 0;padding:0 16px;font-size:13px;color:var(--muted)}
+nav.crumbs a{color:var(--accent);text-decoration:none}
+nav.crumbs a:hover{text-decoration:underline}
+nav.crumbs .here{color:var(--fg);font-weight:bold}
+
+/* ---- en-tete de page ---- */
+.page-head{margin:18px auto;padding:34px 24px;background:var(--hdr-grad);color:var(--hdrtxt);border-radius:6px;
+  position:relative;overflow:hidden;border:2px solid #000;box-shadow:0 6px 18px var(--shadow);animation:fadein .3s ease both}
+.page-head h1{margin:0 0 6px;font-size:clamp(26px,5vw,46px);text-transform:uppercase;letter-spacing:2px;
+  text-shadow:3px 3px 0 #000,-1px -1px 0 #000}
+.page-head .lead{max-width:760px;margin:0;font-size:15px;text-shadow:1px 1px 0 rgba(0,0,0,.6)}
+.page-head .pin{position:absolute;top:10px;right:16px;font-size:30px;transform:rotate(18deg);filter:drop-shadow(2px 2px 2px #000)}
+.badge{display:inline-block;background:#000;color:#fff;border:1px solid var(--accent);padding:2px 10px;border-radius:12px;font-size:12px;margin-top:10px}
+
+@keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes slidein{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* ---- grille media ---- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;margin-top:8px}
+.card{background:var(--card);border:1px solid var(--cardbd);overflow:hidden;cursor:pointer;
+  transition:transform .25s ease,box-shadow .25s ease;animation:slidein .3s ease both;position:relative}
+.card:hover{transform:translateY(-4px) rotate(-.6deg);box-shadow:0 8px 20px var(--shadow);border-color:var(--accent)}
+.card .thumb{width:100%;height:170px;object-fit:cover;background:#1c1c1c}
+.card figcaption{padding:8px 10px;font-size:12px}
+.card .fname{display:block;word-break:break-all;color:var(--fg)}
+.card .fsize{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+/* variantes de tuile par page */
+.tile-sharp .card{border-radius:0}
+.tile-rounded .card{border-radius:14px}
+.tile-notch .card{clip-path:polygon(0 0,100% 0,100% 86%,86% 100%,0 100%)}
+.tile-slant .card{clip-path:polygon(0 5%,100% 0,100% 100%,0 100%)}
+.tile-polaroid .card{border-radius:2px;border-bottom:18px solid var(--card);box-shadow:0 4px 10px var(--shadow)}
+.tile-pin .card{border-radius:10px}
+.tile-pin .card::before{content:"\1F4CC";position:absolute;top:-6px;left:50%;transform:translateX(-50%);font-size:18px;z-index:2;filter:drop-shadow(1px 1px 1px #000)}
+
+/* ---- tuiles racine (formes variees, boite carree uniforme => grille reguliere) ---- */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:24px;margin-top:10px}
+.tile{display:block;text-decoration:none;color:var(--fg);text-align:center;animation:slidein .3s ease both}
+.tile .shape{display:block;width:100%;aspect-ratio:1/1;height:auto;overflow:hidden;background:var(--hdr-grad);border:3px solid var(--accent);
+  transition:transform .25s ease,box-shadow .25s ease;position:relative}
+.tile:hover .shape{transform:scale(1.04) rotate(-1deg);box-shadow:0 0 22px var(--accent)}
+.tile .shape img{width:100%;height:100%;object-fit:cover}
+.tile .noimg{width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-align:center;
+  background:var(--hdr-grad);color:#fff;font-size:14px;padding:10px;text-shadow:2px 2px 0 #000}
+.tile .tlabel{display:block;margin-top:10px;font-size:15px;text-transform:uppercase;letter-spacing:1px}
+.tile .tcount{display:block;font-size:12px;color:var(--muted)}
+
+/* ---- audio (musique) ---- */
+.tracks{display:flex;flex-direction:column;gap:14px;margin-top:8px}
+.track{background:var(--card);border:1px solid var(--cardbd);border-left:5px solid var(--accent);padding:12px 14px;border-radius:4px;animation:slidein .3s ease both}
+.track .tname{font-size:14px;word-break:break-all;margin-bottom:6px}
+.track .tsize{color:var(--muted);font-size:12px}
+.track audio{width:100%;margin-top:8px}
+
+/* ---- pagination ---- */
+nav.pager{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:30px auto 0}
+nav.pager .pg{padding:7px 14px;border:2px solid var(--accent);background:#000;color:#fff;text-decoration:none;border-radius:3px;font-size:14px;transition:all .2s ease}
+nav.pager .pg:hover{background:var(--accent);color:#000}
+nav.pager .pg.current{background:var(--accent);color:#000;font-weight:bold;cursor:default;pointer-events:none;box-shadow:0 0 8px var(--accent)}
+nav.pager .pg.disabled{opacity:.35;pointer-events:none;cursor:default}
+
+/* ---- lightbox ---- */
+.lightbox{display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.94);
+  align-items:center;justify-content:center;flex-direction:column;padding:30px}
+.lightbox .lb-img{max-width:92vw;max-height:80vh;object-fit:contain;border:3px solid var(--accent);box-shadow:0 0 30px #000}
+.lightbox .lb-cap{color:#fff;margin-top:14px;font-size:14px;word-break:break-all;text-align:center;max-width:90vw}
+.lb-close{position:absolute;top:18px;right:24px;font-size:26px}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);font-size:40px;padding:4px 16px}
+.lb-prev{left:18px}.lb-next{right:18px}
+.lb-close,.lb-nav{background:#000;color:#fff;border:2px solid var(--accent);cursor:pointer;border-radius:4px;line-height:1}
+.lb-close:hover,.lb-nav:hover{background:var(--accent);color:#000}
+
+/* ---- divers ---- */
+.note{background:var(--card);border:1px dashed var(--accent);padding:14px 16px;border-radius:4px;margin-top:18px;font-size:14px}
+.section-title{margin:30px 0 4px;font-size:22px;text-transform:uppercase;letter-spacing:1px;border-left:6px solid var(--accent);padding-left:12px}
+footer.foot{margin-top:40px;padding:20px 16px;border-top:2px dashed #444;color:var(--muted);font-size:12px;text-align:center}
+@media (max-width:520px){.card .thumb{height:140px}nav.main-menu a{font-size:12px;padding:5px 9px}}
+</style>
+<script>
+(function(){
+  'use strict';
+  function setStyle(el,styles){ if(!el) return; for(var k in styles){ el.style.setProperty(k,styles[k],'important'); } }
+  function lsGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+  function lsSet(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
+  function applyTheme(t){ document.documentElement.setAttribute('data-theme', t==='light'?'light':'dark'); }
+  var FONTS=[
+    {name:"Calligraphie",css:"'Special Elite', Georgia, serif"},
+    {name:"Courier",css:"'Courier New', Courier, monospace"},
+    {name:"Georgia",css:"Georgia, 'Times New Roman', serif"},
+    {name:"Trebuchet",css:"'Trebuchet MS', Helvetica, sans-serif"},
+    {name:"Verdana",css:"Verdana, Geneva, sans-serif"}
+  ];
+  function applyFont(idx){
+    var f=FONTS[((idx%FONTS.length)+FONTS.length)%FONTS.length];
+    setStyle(document.body,{'font-family':f.css});
+    var btn=document.querySelector('[data-action="font"]');
+    if(btn){ var lbl=btn.querySelector('.btn-label')||btn; lbl.textContent='Police : '+f.name; }
+  }
+  function lockCentering(){
+    var sel=['nav.main-menu','nav.social-menu','header.toolbar'];
+    for(var i=0;i<sel.length;i++){
+      setStyle(document.querySelector(sel[i]),{
+        'display':'flex','justify-content':'center','align-items':'center',
+        'margin-left':'auto','margin-right':'auto','width':'100%','float':'none','flex-wrap':'wrap'
+      });
+    }
+    var uls=document.querySelectorAll('nav.main-menu>ul,nav.social-menu>ul');
+    for(var j=0;j<uls.length;j++){
+      setStyle(uls[j],{'display':'flex','flex-wrap':'wrap','justify-content':'center','align-items':'center','margin':'0 auto','padding':'0','list-style':'none','float':'none'});
+    }
+  }
+  var images=(window.__LB_IMAGES||[]);
+  var curIdx=-1;
+  function lbEl(){ return document.getElementById('lightbox'); }
+  function openLB(i){
+    var lb=lbEl(); if(!lb||!images.length) return;
+    curIdx=((i%images.length)+images.length)%images.length;
+    var img=document.getElementById('lb-img'); if(img){ img.src=images[curIdx].src; img.alt=images[curIdx].name; }
+    var cap=document.getElementById('lb-cap'); if(cap){ cap.textContent=images[curIdx].name; }
+    setStyle(lb,{'display':'flex'}); lb.setAttribute('aria-hidden','false');
+  }
+  function closeLB(){ var lb=lbEl(); if(lb){ setStyle(lb,{'display':'none'}); lb.setAttribute('aria-hidden','true'); curIdx=-1; } }
+  function navLB(d){ if(curIdx>=0) openLB(curIdx+d); }
+  document.addEventListener('click',function(e){
+    var node=e.target;
+    while(node && node!==document){
+      if(node.nodeType===1){
+        var act=node.getAttribute&&node.getAttribute('data-action');
+        if(act==='music'){ e.preventDefault(); var u=node.getAttribute('data-music-url'); if(u){ window.open(u,'lecteurMusique','width=480,height=380,scrollbars=yes,resizable=yes'); } return; }
+        if(act==='font'){ e.preventDefault(); var idx=parseInt(lsGet('font-idx')||'0',10); if(isNaN(idx))idx=0; idx=(idx+1)%FONTS.length; lsSet('font-idx',String(idx)); applyFont(idx); return; }
+        if(act==='theme'){ e.preventDefault(); var cur=document.documentElement.getAttribute('data-theme')||'dark'; var nt=(cur==='dark')?'light':'dark'; applyTheme(nt); lsSet('theme',nt); return; }
+        var cls=node.classList;
+        if(node.id==='lb-close'||(cls&&cls.contains('lb-close'))){ e.preventDefault(); closeLB(); return; }
+        if(node.id==='lb-prev'){ e.preventDefault(); navLB(-1); return; }
+        if(node.id==='lb-next'){ e.preventDefault(); navLB(1); return; }
+        if(node.id==='lightbox'){ if(e.target===node){ closeLB(); } return; }
+        var li=node.getAttribute&&node.getAttribute('data-lb-idx');
+        if(li!==null&&li!==undefined&&li!==''){ e.preventDefault(); openLB(parseInt(li,10)); return; }
+      }
+      node=node.parentNode;
+    }
+  },false);
+  document.addEventListener('keydown',function(e){
+    if(curIdx<0) return;
+    if(e.key==='Escape'||e.key==='Esc'){ closeLB(); }
+    else if(e.key==='ArrowLeft'){ navLB(-1); }
+    else if(e.key==='ArrowRight'){ navLB(1); }
+  },false);
+  function init(){
+    lockCentering();
+    var th=lsGet('theme'); if(th){ applyTheme(th); }
+    var fi=parseInt(lsGet('font-idx')||'0',10); if(isNaN(fi))fi=0; applyFont(fi);
+  }
+  if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded',init); }
+  else { init(); }
+})();
+</script>
+</head>
+<body>
+<nav class="main-menu" style="display:flex !important;justify-content:center !important;align-items:center !important;margin:0 auto !important;width:100% !important;float:none !important;flex-wrap:wrap !important;" aria-label="Menu principal">
+<ul>
+<li><a class="active" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html" target="_blank" rel="noopener">Accueil</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html" target="_blank" rel="noopener">Menu Rapide</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/sitealeatoire/index.html" target="_blank" rel="noopener">Aleatoire</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Bannieres_De_Pascal/index.html" target="_blank" rel="noopener">Mes Bannieres</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/La_Musique_Libre/index.html" target="_blank" rel="noopener">Musique Pascal</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/menusociaux/index.html" target="_blank" rel="noopener">Menu Sociaux</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Toiles_De_Pascal/index.html" target="_blank" rel="noopener">Mon Arts</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Video_En_Ligne/index.html" target="_blank" rel="noopener">Video en ligne</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/clipenligne/index.html" target="_blank" rel="noopener">Clips Video</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/De_Folie_De_Pascal/index.html" target="_blank" rel="noopener">Folie De Pascal</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/300_illusions_Optiques/index.html" target="_blank" rel="noopener">Illution Optique</a></li>
+</ul>
+</nav>
+<nav class="social-menu" style="display:flex !important;justify-content:center !important;align-items:center !important;margin:0 auto !important;width:100% !important;float:none !important;flex-wrap:wrap !important;" aria-label="Reseaux sociaux">
+<ul>
+<li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+<li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+<li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+<li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+<li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+</ul>
+</nav>
+<header class="toolbar" style="display:flex !important;justify-content:center !important;align-items:center !important;margin:0 auto !important;width:100% !important;float:none !important;flex-wrap:wrap !important;" role="toolbar" aria-label="Barre d'outils">
+<button class="tb-btn music-btn" type="button" data-action="music" data-music-url="musique/index.html"><span class="btn-label">Musique</span></button>
+<button class="tb-btn font-btn" type="button" data-action="font"><span class="btn-label">Police</span></button>
+<a class="tb-btn home-btn btn" href="index.html"><span class="btn-label">Accueil</span></a>
+<button class="tb-btn theme-btn" type="button" data-action="theme"><span class="btn-label">Mode clair/sombre</span></button>
+</header>
+<nav class="crumbs" aria-label="Fil d'Ariane"><span class="here">Accueil</span></nav>
+<div class="wrap">
+<header class="page-head"><span class="pin">&#128204;</span><h1>Textures Rares &amp; Musique Libre</h1><p class="lead">Archive hors-ligne des textures haute resolution et de la musique libre de droit de Pascal Delfosse. Tout fonctionne sans Internet, directement depuis le disque (file://). Parcourez les collections ci-dessous : chaque tuile ouvre une galerie dediee avec visionneuse plein ecran. La barre d'outils permet de changer la police, basculer clair/sombre et ouvrir le lecteur musique en fenetre flottante.</p><span class="badge">21 collections &bull; 503 medias</span></header>
+<h2 class="section-title">Collections</h2>
+<section class="tiles">
+<a class="tile" href="image/16_Old_Iron_Vol3/index.html"><span class="shape" style=""><img src="image/16_Old_Iron_Vol3/1/mini1.jpg" alt="Old Iron Vol3"></span><span class="tlabel">Old Iron Vol3</span><span class="tcount">16 textures</span></a>
+<a class="tile" href="image/17_Wooden_Board/index.html"><span class="shape" style="clip-path:circle(48% at 50% 50%);"><img src="image/17_Wooden_Board/1/mini1.JPG" alt="Wooden Board"></span><span class="tlabel">Wooden Board</span><span class="tcount">17 textures</span></a>
+<a class="tile" href="image/18_Fonds_Animer/index.html"><span class="shape" style="clip-path:polygon(25% 4%,75% 4%,100% 50%,75% 96%,25% 96%,0 50%);"><img src="image/18_Fonds_Animer/1/mini1.gif" alt="Fonds Animer"></span><span class="tlabel">Fonds Animer</span><span class="tcount">18 textures</span></a>
+<a class="tile" href="image/19_Fonds_Tissu/index.html"><span class="shape" style="clip-path:polygon(50% 1%,99% 50%,50% 99%,1% 50%);"><img src="image/19_Fonds_Tissu/1/mini1.jpg" alt="Fonds Tissu"></span><span class="tlabel">Fonds Tissu</span><span class="tcount">19 textures</span></a>
+<a class="tile" href="image/20_Gold_Pattern_Sondark/index.html"><span class="shape" style="clip-path:polygon(14% 0,86% 0,100% 100%,0 100%);"><img src="image/20_Gold_Pattern_Sondark/1/mini1.jpg" alt="Gold Pattern Sondark"></span><span class="tlabel">Gold Pattern Sondark</span><span class="tcount">20 textures</span></a>
+<a class="tile" href="image/20_Paint_Splatter_And_Brushes/index.html"><span class="shape" style="clip-path:inset(16% 0);"><img src="image/20_Paint_Splatter_And_Brushes/1/mini1.png" alt="Paint Splatter And Brushes"></span><span class="tlabel">Paint Splatter And Brushes</span><span class="tcount">20 textures</span></a>
+<a class="tile" href="image/20_Sky_Vol3/index.html"><span class="shape" style=""><img src="image/20_Sky_Vol3/1/mini1.jpg" alt="Sky Vol3"></span><span class="tlabel">Sky Vol3</span><span class="tcount">20 textures</span></a>
+<a class="tile" href="image/20_Tree_Bark/index.html"><span class="shape" style="clip-path:circle(48% at 50% 50%);"><img src="image/20_Tree_Bark/1/mini1.jpg" alt="Tree Bark"></span><span class="tlabel">Tree Bark</span><span class="tcount">20 textures</span></a>
+<a class="tile" href="image/20_Vivid_Bright_Watercolor/index.html"><span class="shape" style="clip-path:polygon(25% 4%,75% 4%,100% 50%,75% 96%,25% 96%,0 50%);"><img src="image/20_Vivid_Bright_Watercolor/1/mini1.jpeg" alt="Vivid Bright Watercolor"></span><span class="tlabel">Vivid Bright Watercolor</span><span class="tcount">20 textures</span></a>
+<a class="tile" href="image/20_Weathered_Sea_Concrete/index.html"><span class="shape" style="clip-path:polygon(50% 1%,99% 50%,50% 99%,1% 50%);"><img src="image/20_Weathered_Sea_Concrete/1/mini1.jpg" alt="Weathered Sea Concrete"></span><span class="tlabel">Weathered Sea Concrete</span><span class="tcount">20 textures</span></a>
+<a class="tile" href="image/23_Abstract_Watercolor/index.html"><span class="shape" style="clip-path:polygon(14% 0,86% 0,100% 100%,0 100%);"><img src="image/23_Abstract_Watercolor/1/mini1.jpg" alt="Abstract Watercolor"></span><span class="tlabel">Abstract Watercolor</span><span class="tcount">23 textures</span></a>
+<a class="tile" href="image/26_JD_Beautiful_World/index.html"><span class="shape" style="clip-path:inset(16% 0);"><img src="image/26_JD_Beautiful_World/000/1/mini1.jpg" alt="JD Beautiful World"></span><span class="tlabel">JD Beautiful World</span><span class="tcount">26 textures</span></a>
+<a class="tile" href="image/27_Foiland_Glitter_Bundle/index.html"><span class="shape" style=""><img src="image/27_Foiland_Glitter_Bundle/000/1/mini1.jpg" alt="Foiland Glitter Bundle"></span><span class="tlabel">Foiland Glitter Bundle</span><span class="tcount">27 textures</span></a>
+<a class="tile" href="image/29_Palm_Bark/index.html"><span class="shape" style="clip-path:circle(48% at 50% 50%);"><img src="image/29_Palm_Bark/000/1/mini1.jpg" alt="Palm Bark"></span><span class="tlabel">Palm Bark</span><span class="tcount">29 textures</span></a>
+<a class="tile" href="image/30_Acrylic_Fluid/index.html"><span class="shape" style="clip-path:polygon(25% 4%,75% 4%,100% 50%,75% 96%,25% 96%,0 50%);"><img src="image/30_Acrylic_Fluid/1/mini1.jpg" alt="Acrylic Fluid"></span><span class="tlabel">Acrylic Fluid</span><span class="tcount">30 textures</span></a>
+<a class="tile" href="image/30_Black/index.html"><span class="shape" style="clip-path:polygon(50% 1%,99% 50%,50% 99%,1% 50%);"><img src="image/30_Black/1/mini1.jpg" alt="Black"></span><span class="tlabel">Black</span><span class="tcount">30 textures</span></a>
+<a class="tile" href="image/30_Graffity/index.html"><span class="shape" style="clip-path:polygon(14% 0,86% 0,100% 100%,0 100%);"><img src="image/30_Graffity/1/mini1.JPG" alt="Graffity"></span><span class="tlabel">Graffity</span><span class="tcount">30 textures</span></a>
+<a class="tile" href="image/30_Paper/index.html"><span class="shape" style="clip-path:inset(16% 0);"><img src="image/30_Paper/1/mini1.png" alt="Paper"></span><span class="tlabel">Paper</span><span class="tcount">30 textures</span></a>
+<a class="tile" href="image/30_VintagePaper/index.html"><span class="shape" style=""><img src="image/30_VintagePaper/000/1/mini1.jpg" alt="VintagePaper"></span><span class="tlabel">VintagePaper</span><span class="tcount">60 textures</span></a>
+<a class="tile" href="image/31_Dpi/index.html"><span class="shape" style="clip-path:circle(48% at 50% 50%);"><img src="image/31_Dpi/1/mini1.jpg" alt="Dpi"></span><span class="tlabel">Dpi</span><span class="tcount">21 textures</span></a>
+<a class="tile" href="musique/index.html"><span class="shape" style="clip-path:polygon(25% 4%,75% 4%,100% 50%,75% 96%,25% 96%,0 50%);"><div class="noimg">Lecteur Musique</div></span><span class="tlabel">Lecteur Musique</span><span class="tcount">7 pistes</span></a>
+</section>
+<div class="note"><strong>Astuce :</strong> double-cliquez sur <code>index.html</code> pour ouvrir le site. Les ressources externes (style, script, favicon du site distant) sont un simple bonus : si Internet est absent, elles echouent en silence et la page reste pleinement fonctionnelle.</div>
+</div>
+<footer class="foot">Site genere hors-ligne &bull; Theme punk &bull; Ressources : Pascal Delfosse &bull; Navigation 100%% locale (file://)</footer>
+</body>
+</html>
